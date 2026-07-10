@@ -1,1 +1,1 @@
-# Odin-landing-page
+This is a landing page that i created to combine all my foundations of html, css ,and flexbox to create a landing page.
